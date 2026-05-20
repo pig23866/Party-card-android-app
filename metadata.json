@@ -1,0 +1,6 @@
+{
+  "name": "填空派對 - 卡牌工作室",
+  "description": "自訂遊戲桌遊卡牌的工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
